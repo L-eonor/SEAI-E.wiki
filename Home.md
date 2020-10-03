@@ -15,7 +15,7 @@ Welcome to the SEAI-E wiki!
 | Fernando Silva       | up201604125  |  FS#4289             |        x         |        x       |  fernandojpsilva   |      x
 | Francisco Oliveira   | up201604934  |  FXGO#9473           |        x         |        x       |  FXGO98            |      x
 | João Marcelo Santos  | up201605317  |  a9884#4565          |        x         |        x       |  JMarceloCasanova  |      x
-| João Vasco Fernandes | up201603219  |                      |                  |        x       |  up201603219       |      x
+| João Vasco Fernandes | up201603219  |  João14#8224         |        x         |        x       |  up201603219       |      x
 | Leonor Santos        | up201504515  |  leonor#4151         |        x         |        x       |  L-eonor           |      x
 | Miguel Lousada       | up201603379  |                      |                  |        x       |  leugime           |      x
 | Ricardo Martins      | up201608378  |  RASM98#4605         |        x         |        x       |  ricardoasmartins  |      x
