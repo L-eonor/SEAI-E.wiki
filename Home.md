@@ -1,8 +1,8 @@
 Welcome to the SEAI-E wiki!
 
-# RESOURCES: \
-*  DRIVE:   https://drive.google.com/drive/u/2/folders/0ADHP4GI7N6cTUk9PVA \
-*  DISCORD: https://discord.gg/SPDxsM \
+# RESOURCES: 
+*  DRIVE:   https://drive.google.com/drive/u/2/folders/0ADHP4GI7N6cTUk9PVA 
+*  DISCORD: https://discord.gg/SPDxsM 
 *  GIT:     SEAI-E; https://github.com/L-eonor/SEAI-E 
 
 # Elements and accesses: 
