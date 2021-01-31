@@ -19,7 +19,7 @@ Sendo que deste conjunto de comandos resulta:
 * Abrir Neptus
 
 ## DUNE
-O DUNE, tal e qual como se encontra neste repositório, não é utilizável, sendo aconselhado que se crie um clone a partir do link do LSTS, adicionando os ficheiros desejados, em dune/source/src para as tarefas, e em dune/source/etc/ceov-asv.ini para o ficheiro de configuração do USV. Após essa adição, pode-se inserir, na linha de comandos na pasta dune/build:
+O DUNE, tal e qual como se encontra neste repositório, não é utilizável, sendo aconselhado que se crie um clone a partir do link do LSTS, adicionando os ficheiros desejados, em dune/source/src para as tarefas, e em dune/source/etc/ceov-asv.ini para o ficheiro de configuração do USV. Após essa adição, pode-se inserir na linha de comandos na pasta dune/build:
 ```
 make rebuild_cache && make
 ```
