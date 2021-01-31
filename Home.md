@@ -1,5 +1,6 @@
-# Documentação
-A documentação principal produzida encontra-se na pasta "Documentation" da raíz deste git.
+# Demonstrações de Resultados e Documentação
+Alguns exemplos do sistema em funcionamento estão disponíveis, em formato de vídeo, no link abaixo, juntamente com documentação produzida ao longo do projeto. A documentação também se encontra na pasta "Documentation" da raíz deste git.
+https://sites.google.com/g.uporto.pt/seai-equipae
 
 # Toolchain LSTS
 Para o projeto utilizou-se a toolchain do LSTS, nomeadamente o DUNE e o Neptus, cujos repositórios públicos encontram-se em:
