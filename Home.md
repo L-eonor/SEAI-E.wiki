@@ -1,12 +1,11 @@
-Welcome to the SEAI-E wiki!
+# Team Info
 
-# RESOURCES: 
+## RESOURCES: 
 *  DRIVE:   https://drive.google.com/drive/u/2/folders/0ADHP4GI7N6cTUk9PVA 
-*  DISCORD: https://discord.gg/SPDxsM 
-*  GIT:     SEAI-E; https://github.com/L-eonor/SEAI-E 
+*  DISCORD: https://discord.gg/SPDxsM
 *  Google Calendar: https://calendar.google.com/calendar/u/0?cid=NWM4aWU5NmYyY2QwazcyMTBocjRmM3EwNmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
 
-# Elements and accesses: 
+## Elements and accesses: 
   
 |  Name                | UP           |  Discord Name        |  Discord Access  |  Drive Access  | Git Name           | Git Access |
 |----------------------|--------------|----------------------|:----------------:|:--------------:|--------------------|:----------:|
